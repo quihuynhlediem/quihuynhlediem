@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:14B8A6&height=200&section=header&text=Qui%20Huynh&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Software%20Engineer%20%E2%80%A2%20Ho%20Chi%20Minh%20City%2C%20Vietnam&descAlignY=58&descSize=18" alt="Qui Huynh" />
+  <img src="assets/banner.svg" alt="Qui Huynh, AI and Software Engineer" width="100%" />
 </p>
 
 <p align="center">
